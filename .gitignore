@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+*.log
+*.pkl
+*.pth
+*.pt
+catboost_info/
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large CSV datasets (>100MB, use Git LFS or download separately)
+KNA/CSV Files/UNSW-NB15_1.csv
+KNA/CSV Files/UNSW-NB15_2.csv
+KNA/CSV Files/UNSW-NB15_3.csv
+
+# Documents & presentations
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pages
+*.key
+*.xlsx
+*.xls
+research paper/
+
+# Virtual environments
+ASEP_2/
